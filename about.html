@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — SF Solution Hub</title>
+  <meta name="description" content="Learn about SF Solution Hub — our mission, team, and commitment to the Salesforce community." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="SF_Solution_Hub.png" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="SF_Solution_Hub.png" alt="SF Solution Hub Logo" />
+        <div class="nav-logo-text">
+          <span class="brand"><span>SF</span> Solution Hub</span>
+          <span class="tagline">Connecting Salesforce. Empowering Business.</span>
+        </div>
+      </a>
+      <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="challenges.html">SF Challenges</a></li>
+        <li><a href="learning.html">SF Learning</a></li>
+        <li><a href="tips.html">Tips & Tricks</a></li>
+        <li><a href="about.html" class="active">About Us</a></li>
+        <li><a href="challenges.html" class="nav-cta">Get Started →</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <div class="breadcrumb"><a href="index.html">Home</a> › About Us</div>
+      <div class="section-label" style="color:var(--cyan);">🌐 Our Story</div>
+      <h1>About <span>SF Solution Hub</span></h1>
+      <p>We're a community of passionate Salesforce professionals on a mission to make Salesforce knowledge accessible to everyone.</p>
+    </div>
+  </div>
+
+  <!-- MISSION -->
+  <section class="section">
+    <div class="container">
+      <div class="about-grid">
+        <div>
+          <div class="section-label">Our Mission</div>
+          <h2 class="section-title">Connecting Salesforce.<br />Empowering Business.</h2>
+          <p style="font-size:1rem; color:var(--text-light); line-height:1.8; margin-bottom:1.25rem;">
+            SF Solution Hub was founded with a single belief: that great Salesforce knowledge should be free, practical, and community-driven. Too many professionals struggle to find reliable, up-to-date resources — so we built the hub we always wished existed.
+          </p>
+          <p style="font-size:1rem; color:var(--text-light); line-height:1.8; margin-bottom:2rem;">
+            From beginners taking their first steps with Salesforce, to seasoned architects designing enterprise solutions — our content, challenges, and community are designed to meet you where you are and take you further.
+          </p>
+          <div style="display:flex; gap:1rem; flex-wrap:wrap;">
+            <a href="challenges.html" class="btn btn-primary">Explore Challenges</a>
+            <a href="learning.html" class="btn btn-outline" style="color:var(--navy); border-color:var(--gray-light);">Learning Paths</a>
+          </div>
+        </div>
+        <div class="about-visual">
+          <img src="SF_Solution_Hub.png" alt="SF Solution Hub" />
+          <p style="color:rgba(255,255,255,0.5); font-size:0.8rem; margin-top:1.5rem; text-align:center; position:relative; z-index:2; font-family:var(--font-head); letter-spacing:0.05em;">CONNECTING SALESFORCE. EMPOWERING BUSINESS.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VALUES -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-label">What Drives Us</div>
+      <h2 class="section-title">Our Core Values</h2>
+      <div class="cards-grid">
+        <div class="card">
+          <div class="card-icon">🎯</div>
+          <h3 class="card-title">Practical First</h3>
+          <p class="card-text">Every piece of content we publish must be immediately usable. No fluff, no theory without application — only real-world, battle-tested knowledge.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🤝</div>
+          <h3 class="card-title">Community Powered</h3>
+          <p class="card-text">Our best content comes from the community. We celebrate contributions, share credit, and believe that knowledge grows when it's shared freely.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">📈</div>
+          <h3 class="card-title">Always Current</h3>
+          <p class="card-text">Salesforce releases 3 major updates a year. We commit to keeping our content up to date with every release so you're never working with stale information.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🌍</div>
+          <h3 class="card-title">Inclusive & Accessible</h3>
+          <p class="card-text">Whether you're in Mumbai, San Francisco, or Lagos — quality Salesforce education should be available to everyone, regardless of budget or background.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TEAM -->
+  <section class="section">
+    <div class="container">
+      <div class="section-label">The People</div>
+      <h2 class="section-title">Meet Our Team</h2>
+      <p class="section-desc">Certified Salesforce professionals who live and breathe the ecosystem every day.</p>
+      <div class="team-grid">
+
+        <div class="team-card">
+          <div class="team-avatar">👨‍💼</div>
+          <div class="team-name">Rahul Sharma</div>
+          <div class="team-role">Founder & Salesforce Architect</div>
+          <p class="team-bio">12× Certified | 10 years in Salesforce. Specializes in enterprise architecture and multi-cloud implementations.</p>
+        </div>
+
+        <div class="team-card">
+          <div class="team-avatar">👩‍💻</div>
+          <div class="team-name">Priya Nair</div>
+          <div class="team-role">Lead Developer & Content Creator</div>
+          <p class="team-bio">Platform Developer II & LWC specialist. Creates hands-on challenges and developer-focused content.</p>
+        </div>
+
+        <div class="team-card">
+          <div class="team-avatar">👨‍🏫</div>
+          <div class="team-name">Arjun Patel</div>
+          <div class="team-role">Community Manager</div>
+          <p class="team-bio">Admin & App Builder certified. Manages community discussions and ensures every question gets answered.</p>
+        </div>
+
+        <div class="team-card">
+          <div class="team-avatar">👩‍🎓</div>
+          <div class="team-name">Sneha Kulkarni</div>
+          <div class="team-role">Certification Specialist</div>
+          <p class="team-bio">8× Certified. Writes in-depth certification guides and practice exams that have helped 500+ professionals pass their exams.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- MILESTONES -->
+  <section class="section section-dark">
+    <div class="container">
+      <div class="section-label" style="color:var(--cyan); justify-content:center;">Our Journey</div>
+      <h2 class="section-title light" style="text-align:center; margin-bottom:3rem;">Hub Milestones</h2>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(200px, 1fr)); gap:2rem; text-align:center;">
+        <div>
+          <div style="font-family:var(--font-head); font-size:2.5rem; font-weight:800; color:var(--cyan); margin-bottom:0.5rem;">2022</div>
+          <div style="font-size:0.9rem; color:rgba(255,255,255,0.7);">SF Solution Hub Founded</div>
+        </div>
+        <div>
+          <div style="font-family:var(--font-head); font-size:2.5rem; font-weight:800; color:var(--cyan); margin-bottom:0.5rem;">500+</div>
+          <div style="font-size:0.9rem; color:rgba(255,255,255,0.7);">Articles & Guides Published</div>
+        </div>
+        <div>
+          <div style="font-family:var(--font-head); font-size:2.5rem; font-weight:800; color:var(--cyan); margin-bottom:0.5rem;">5K+</div>
+          <div style="font-size:0.9rem; color:rgba(255,255,255,0.7);">Community Members</div>
+        </div>
+        <div>
+          <div style="font-family:var(--font-head); font-size:2.5rem; font-weight:800; color:var(--cyan); margin-bottom:0.5rem;">95%</div>
+          <div style="font-size:0.9rem; color:rgba(255,255,255,0.7);">Certification Pass Rate</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section">
+    <div class="container" style="max-width:680px; text-align:center;">
+      <div class="section-label" style="justify-content:center;">Get In Touch</div>
+      <h2 class="section-title" style="margin-bottom:0.75rem;">Have a Question or Want to Contribute?</h2>
+      <p style="color:var(--text-light); margin-bottom:2.5rem;">We'd love to hear from you — whether it's a challenge idea, a guest post, or just saying hello.</p>
+      <div style="background:var(--off-white); border-radius:var(--radius-lg); padding:2rem; border:1px solid var(--gray-light);">
+        <div style="display:flex; flex-direction:column; gap:1rem;">
+          <input type="text" placeholder="Your Name" style="padding:0.8rem 1rem; border-radius:10px; border:1.5px solid var(--gray-light); font-family:var(--font-body); font-size:0.9rem; outline:none; color:var(--text);" />
+          <input type="email" placeholder="Your Email" style="padding:0.8rem 1rem; border-radius:10px; border:1.5px solid var(--gray-light); font-family:var(--font-body); font-size:0.9rem; outline:none; color:var(--text);" />
+          <textarea placeholder="Your Message" rows="4" style="padding:0.8rem 1rem; border-radius:10px; border:1.5px solid var(--gray-light); font-family:var(--font-body); font-size:0.9rem; resize:vertical; outline:none; color:var(--text);"></textarea>
+          <button class="btn btn-primary" style="width:100%; justify-content:center;" type="button">Send Message</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="SF_Solution_Hub.png" alt="SF Solution Hub" />
+          <p>Connecting Salesforce professionals with the resources, challenges, and community they need to thrive.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-btn">in</a>
+            <a href="#" class="social-btn">𝕏</a>
+            <a href="#" class="social-btn">⌥</a>
+            <a href="#" class="social-btn">☁</a>
+          </div>
+        </div>
+        <div class="footer-col"><h4>Learn</h4><ul>
+          <li><a href="learning.html">Learning Paths</a></li>
+          <li><a href="learning.html">Certification Prep</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Practice</h4><ul>
+          <li><a href="challenges.html">SF Challenges</a></li>
+          <li><a href="tips.html">Tips & Tricks</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Company</h4><ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul></div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 <span>SF Solution Hub</span>. All rights reserved.</span>
+        <span>Made with ☁️ for the Salesforce Community</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('navMenu').classList.toggle('open');
+    }
+  </script>
+</body>
+</html>

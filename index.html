@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SF Solution Hub — Connecting Salesforce. Empowering Business.</title>
+  <meta name="description" content="Your go-to resource for Salesforce challenges, learning paths, tips, and community insights." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="SF_Solution_Hub.png" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="SF_Solution_Hub.png" alt="SF Solution Hub Logo" />
+        <div class="nav-logo-text">
+          <span class="brand"><span>SF</span> Solution Hub</span>
+          <span class="tagline">Connecting Salesforce. Empowering Business.</span>
+        </div>
+      </a>
+      <div class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </div>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="challenges.html">SF Challenges</a></li>
+        <li><a href="learning.html">SF Learning</a></li>
+        <li><a href="tips.html">Tips & Tricks</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="challenges.html" class="nav-cta">Get Started →</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-grid"></div>
+    <div class="hero-dots">
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">🔵 Salesforce Community Hub</div>
+      <h1>
+        Connecting<br />
+        <span class="accent2">Salesforce.</span><br />
+        Empowering <span class="accent">Business.</span>
+      </h1>
+      <p class="hero-sub">
+        Your ultimate resource for Salesforce challenges, learning paths, expert tips, and
+        community insights. Bridge the gap between knowledge and execution.
+      </p>
+      <div class="hero-actions">
+        <a href="challenges.html" class="btn btn-primary">
+          Explore Challenges
+          <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="learning.html" class="btn btn-outline">Start Learning</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <div class="stats-bar">
+    <div class="stats-inner">
+      <div class="stat-item">
+        <div class="stat-number">50<span>+</span></div>
+        <div class="stat-label">SF Challenges</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">120<span>+</span></div>
+        <div class="stat-label">Learning Resources</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">5K<span>+</span></div>
+        <div class="stat-label">Community Members</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-number">200<span>+</span></div>
+        <div class="stat-label">Tips & Tricks</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FEATURES -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-label">What We Offer</div>
+      <h2 class="section-title">Everything Salesforce,<br />Under One Hub</h2>
+      <p class="section-desc">From beginner challenges to expert certifications, we've curated the best Salesforce content to accelerate your journey.</p>
+      <div class="cards-grid">
+
+        <div class="card fade-in fade-in-1">
+          <div class="card-icon">⚡</div>
+          <div class="card-tag">Challenges</div>
+          <h3 class="card-title">SF Challenges</h3>
+          <p class="card-text">Real-world Salesforce scenarios and hands-on challenges to sharpen your skills — from declarative to programmatic.</p>
+          <a href="challenges.html" class="card-link">
+            Explore Challenges
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <div class="card fade-in fade-in-2">
+          <div class="card-icon">📚</div>
+          <div class="card-tag">Learning</div>
+          <h3 class="card-title">SF Learning Paths</h3>
+          <p class="card-text">Structured learning paths for every role — Admin, Developer, Architect, Consultant, and more. Track your progress.</p>
+          <a href="learning.html" class="card-link">
+            Start Learning
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <div class="card fade-in fade-in-3">
+          <div class="card-icon">💡</div>
+          <div class="card-tag">Tips & Tricks</div>
+          <h3 class="card-title">Expert Tips & Tricks</h3>
+          <p class="card-text">Bite-sized productivity hacks, hidden features, and best practices straight from certified Salesforce professionals.</p>
+          <a href="tips.html" class="card-link">
+            Browse Tips
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <div class="card fade-in fade-in-1">
+          <div class="card-icon">🏆</div>
+          <div class="card-tag">Certifications</div>
+          <h3 class="card-title">Certification Prep</h3>
+          <p class="card-text">Curated study guides, practice questions, and strategies to help you ace your Salesforce certifications.</p>
+          <a href="learning.html" class="card-link">
+            Prep Now
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <div class="card fade-in fade-in-2">
+          <div class="card-icon">🔧</div>
+          <div class="card-tag">Tools</div>
+          <h3 class="card-title">SF Toolkits</h3>
+          <p class="card-text">Useful tools, templates, and snippets to boost your Salesforce implementation workflow and development speed.</p>
+          <a href="tips.html" class="card-link">
+            View Toolkits
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <div class="card fade-in fade-in-3">
+          <div class="card-icon">🌐</div>
+          <div class="card-tag">Community</div>
+          <h3 class="card-title">Community Insights</h3>
+          <p class="card-text">Join discussions, share experiences, and connect with fellow Salesforce professionals across all clouds and industries.</p>
+          <a href="about.html" class="card-link">
+            Join Community
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- LATEST POSTS -->
+  <section class="section">
+    <div class="container">
+      <div class="section-label">Fresh Content</div>
+      <h2 class="section-title">Latest from the Hub</h2>
+      <p class="section-desc">Stay up to date with our newest challenges, tutorials, and Salesforce insights.</p>
+      <div class="cards-grid">
+
+        <div class="post-card">
+          <div class="post-card-banner banner-challenges">☁️</div>
+          <div class="post-card-body">
+            <div class="post-meta">
+              <span>⚡ Challenges</span>
+              <span>📅 April 2025</span>
+              <span>🟡 Intermediate</span>
+            </div>
+            <h3 class="card-title">Flow Builder: Auto-Create Contacts from Lead Conversion</h3>
+            <p class="card-text">Build a record-triggered Flow that automatically creates a linked Contact record during Lead conversion with custom field mapping.</p>
+            <a href="challenges.html" class="card-link">
+              Try Challenge →
+            </a>
+          </div>
+        </div>
+
+        <div class="post-card">
+          <div class="post-card-banner banner-learning">📖</div>
+          <div class="post-card-body">
+            <div class="post-meta">
+              <span>📚 Learning</span>
+              <span>📅 April 2025</span>
+              <span>🟢 Beginner</span>
+            </div>
+            <h3 class="card-title">Complete Guide: Salesforce Admin Certification Roadmap 2025</h3>
+            <p class="card-text">Step-by-step roadmap covering all exam topics, recommended Trailhead modules, and study strategies for the Admin cert.</p>
+            <a href="learning.html" class="card-link">
+              Read Guide →
+            </a>
+          </div>
+        </div>
+
+        <div class="post-card">
+          <div class="post-card-banner banner-tips">💡</div>
+          <div class="post-card-body">
+            <div class="post-meta">
+              <span>💡 Tips</span>
+              <span>📅 March 2025</span>
+              <span>⭐ Pro Tip</span>
+            </div>
+            <h3 class="card-title">10 Hidden Salesforce Features Most Admins Don't Know</h3>
+            <p class="card-text">Unlock productivity with lesser-known features like Quick Text shortcuts, Einstein Activity Capture insights, and more.</p>
+            <a href="tips.html" class="card-link">
+              Read Tips →
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="section section-dark">
+    <div class="container" style="text-align:center;">
+      <div class="section-label" style="justify-content:center; color:var(--cyan);">Join the Hub</div>
+      <h2 class="section-title light" style="margin:0 auto 1rem;">Ready to Level Up<br />Your Salesforce Skills?</h2>
+      <p class="section-desc light" style="margin:0 auto 2rem;">Subscribe to stay updated with the latest challenges, learning resources, and expert insights.</p>
+      <div style="display:flex; gap:1rem; justify-content:center; flex-wrap:wrap;">
+        <a href="challenges.html" class="btn btn-primary">Browse Challenges</a>
+        <a href="learning.html" class="btn btn-outline">Start Learning Path</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="SF_Solution_Hub.png" alt="SF Solution Hub" />
+          <p>Connecting Salesforce professionals with the resources, challenges, and community they need to thrive in the Salesforce ecosystem.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-btn" title="LinkedIn">in</a>
+            <a href="#" class="social-btn" title="Twitter">𝕏</a>
+            <a href="#" class="social-btn" title="GitHub">⌥</a>
+            <a href="#" class="social-btn" title="Trailhead">☁</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Learn</h4>
+          <ul>
+            <li><a href="learning.html">SF Learning Paths</a></li>
+            <li><a href="learning.html">Certification Prep</a></li>
+            <li><a href="learning.html">Video Tutorials</a></li>
+            <li><a href="learning.html">Study Groups</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Practice</h4>
+          <ul>
+            <li><a href="challenges.html">SF Challenges</a></li>
+            <li><a href="challenges.html">Flow Builder Labs</a></li>
+            <li><a href="challenges.html">Apex Coding</a></li>
+            <li><a href="tips.html">Tips & Tricks</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="about.html">Our Team</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 <span>SF Solution Hub</span>. All rights reserved.</span>
+        <span>Made with ☁️ for the Salesforce Community</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('navMenu').classList.toggle('open');
+    }
+  </script>
+</body>
+</html>

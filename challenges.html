@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SF Challenges — SF Solution Hub</title>
+  <meta name="description" content="Real-world Salesforce challenges to sharpen your skills across Admin, Developer, and Architect domains." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="SF_Solution_Hub.png" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="SF_Solution_Hub.png" alt="SF Solution Hub Logo" />
+        <div class="nav-logo-text">
+          <span class="brand"><span>SF</span> Solution Hub</span>
+          <span class="tagline">Connecting Salesforce. Empowering Business.</span>
+        </div>
+      </a>
+      <div class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </div>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="challenges.html" class="active">SF Challenges</a></li>
+        <li><a href="learning.html">SF Learning</a></li>
+        <li><a href="tips.html">Tips & Tricks</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="challenges.html" class="nav-cta">Get Started →</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a> › SF Challenges
+      </div>
+      <div class="section-label" style="color:var(--cyan);">⚡ Hands-On Practice</div>
+      <h1>Salesforce <span>Challenges</span></h1>
+      <p>Real-world scenarios designed to sharpen your declarative and programmatic Salesforce skills. Pick a challenge, solve it, and level up.</p>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="content-layout">
+
+        <!-- CHALLENGES LIST -->
+        <div>
+          <!-- Filter Tabs -->
+          <div class="filter-tabs" id="filterTabs">
+            <button class="filter-btn active" onclick="filterCards('all', this)">All Challenges</button>
+            <button class="filter-btn" onclick="filterCards('admin', this)">Admin</button>
+            <button class="filter-btn" onclick="filterCards('developer', this)">Developer</button>
+            <button class="filter-btn" onclick="filterCards('flow', this)">Flow Builder</button>
+            <button class="filter-btn" onclick="filterCards('apex', this)">Apex</button>
+            <button class="filter-btn" onclick="filterCards('integration', this)">Integration</button>
+          </div>
+
+          <!-- Challenge Cards -->
+          <div class="cards-grid" id="challengeGrid">
+
+            <div class="challenge-card" data-category="flow admin">
+              <div class="challenge-header">
+                <div>
+                  <div class="card-tag">Flow Builder</div>
+                  <h3 class="card-title">Auto-Create Contacts on Lead Conversion</h3>
+                </div>
+                <span class="difficulty diff-intermediate">Intermediate</span>
+              </div>
+              <p class="card-text">Build a record-triggered Flow that automatically creates a linked Contact when a Lead is converted, mapping custom fields across objects.</p>
+              <div class="challenge-tags">
+                <span class="tag">Flow</span>
+                <span class="tag">Lead</span>
+                <span class="tag">Contact</span>
+                <span class="tag">Record-Triggered</span>
+              </div>
+              <a href="#" class="card-link">
+                View Challenge
+                <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+
+            <div class="challenge-card" data-category="apex developer">
+              <div class="challenge-header">
+                <div>
+                  <div class="card-tag">Apex</div>
+                  <h3 class="card-title">Bulk-Safe Trigger: Opportunity Stage Notification</h3>
+                </div>
+                <span class="difficulty diff-advanced">Advanced</span>
+              </div>
+              <p class="card-text">Write a bulk-safe Apex trigger that sends a custom notification when an Opportunity moves to 'Closed Won', using best practice patterns.</p>
+              <div class="challenge-tags">
+                <span class="tag">Apex Trigger</span>
+                <span class="tag">Opportunity</span>
+                <span class="tag">Notifications</span>
+                <span class="tag">Bulkification</span>
+              </div>
+              <a href="#" class="card-link">
+                View Challenge
+                <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+
+            <div class="challenge-card" data-category="admin">
+              <div class="challenge-header">
+                <div>
+                  <div class="card-tag">Admin</div>
+                  <h3 class="card-title">Custom Approval Process for Discount Requests</h3>
+                </div>
+                <span class="difficulty diff-beginner">Beginner</span>
+              </div>
+              <p class="card-text">Design an approval process that routes discount requests on Opportunities over 20% to the Sales Manager, with automatic email alerts.</p>
+              <div class="challenge-tags">
+                <span class="tag">Approval Process</span>
+                <span class="tag">Opportunity</span>
+                <span class="tag">Email Alerts</span>
+              </div>
+              <a href="#" class="card-link">
+                View Challenge
+                <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+
+            <div class="challenge-card" data-category="integration developer">
+              <div class="challenge-header">
+                <div>
+                  <div class="card-tag">Integration</div>
+                  <h3 class="card-title">Callout to External REST API with Named Credentials</h3>
+                </div>
+                <span class="difficulty diff-advanced">Advanced</span>
+              </div>
+              <p class="card-text">Build an Apex HTTP callout using Named Credentials to fetch weather data from an external REST API and store results on Account records.</p>
+              <div class="challenge-tags">
+                <span class="tag">REST API</span>
+                <span class="tag">Named Credentials</span>
+                <span class="tag">Callout</span>
+                <span class="tag">Apex</span>
+              </div>
+              <a href="#" class="card-link">
+                View Challenge
+                <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+
+            <div class="challenge-card" data-category="flow">
+              <div class="challenge-header">
+                <div>
+                  <div class="card-tag">Flow Builder</div>
+                  <h3 class="card-title">Screen Flow: Case Intake with Dynamic Components</h3>
+                </div>
+                <span class="difficulty diff-intermediate">Intermediate</span>
+              </div>
+              <p class="card-text">Create a screen flow for service agents to log cases with dynamic field visibility based on the selected Case Type, including validation rules.</p>
+              <div class="challenge-tags">
+                <span class="tag">Screen Flow</span>
+                <span class="tag">Case</span>
+                <span class="tag">Dynamic Visibility</span>
+              </div>
+              <a href="#" class="card-link">
+                View Challenge
+                <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+
+            <div class="challenge-card" data-category="admin">
+              <div class="challenge-header">
+                <div>
+                  <div class="card-tag">Admin</div>
+                  <h3 class="card-title">Role Hierarchy & Sharing Rules Setup</h3>
+                </div>
+                <span class="difficulty diff-beginner">Beginner</span>
+              </div>
+              <p class="card-text">Configure a role hierarchy for a 3-tier sales organization, set org-wide defaults, and create sharing rules for cross-region visibility.</p>
+              <div class="challenge-tags">
+                <span class="tag">Security</span>
+                <span class="tag">Sharing</span>
+                <span class="tag">Role Hierarchy</span>
+                <span class="tag">OWD</span>
+              </div>
+              <a href="#" class="card-link">
+                View Challenge
+                <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+
+            <div class="challenge-card" data-category="apex developer">
+              <div class="challenge-header">
+                <div>
+                  <div class="card-tag">Apex / LWC</div>
+                  <h3 class="card-title">Custom LWC Account Dashboard with Apex Wire</h3>
+                </div>
+                <span class="difficulty diff-advanced">Advanced</span>
+              </div>
+              <p class="card-text">Build a Lightning Web Component dashboard that shows Account KPIs using @wire Apex methods, with client-side filtering and sorting.</p>
+              <div class="challenge-tags">
+                <span class="tag">LWC</span>
+                <span class="tag">Apex</span>
+                <span class="tag">@wire</span>
+                <span class="tag">Dashboard</span>
+              </div>
+              <a href="#" class="card-link">
+                View Challenge
+                <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+
+            <div class="challenge-card" data-category="admin flow">
+              <div class="challenge-header">
+                <div>
+                  <div class="card-tag">Flow Builder</div>
+                  <h3 class="card-title">Scheduled Flow: Monthly Opportunity Health Check</h3>
+                </div>
+                <span class="difficulty diff-intermediate">Intermediate</span>
+              </div>
+              <p class="card-text">Schedule a Flow to run on the 1st of each month, identify stale opportunities (no activity in 30 days), and update their stage and alert owners.</p>
+              <div class="challenge-tags">
+                <span class="tag">Scheduled Flow</span>
+                <span class="tag">Opportunity</span>
+                <span class="tag">Automation</span>
+              </div>
+              <a href="#" class="card-link">
+                View Challenge
+                <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+
+            <div class="challenge-card" data-category="integration">
+              <div class="challenge-header">
+                <div>
+                  <div class="card-tag">Integration</div>
+                  <h3 class="card-title">Platform Events: Real-Time Order Status Updates</h3>
+                </div>
+                <span class="difficulty diff-advanced">Advanced</span>
+              </div>
+              <p class="card-text">Implement Platform Events to publish and subscribe to order status changes in real-time, connecting Salesforce with an external ERP system.</p>
+              <div class="challenge-tags">
+                <span class="tag">Platform Events</span>
+                <span class="tag">ERP</span>
+                <span class="tag">Real-Time</span>
+                <span class="tag">Event Bus</span>
+              </div>
+              <a href="#" class="card-link">
+                View Challenge
+                <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- SIDEBAR -->
+        <aside>
+          <div class="sidebar-card">
+            <div class="sidebar-title">📊 Challenge Stats</div>
+            <div style="display:flex; flex-direction:column; gap:0.75rem;">
+              <div style="display:flex; justify-content:space-between; font-size:0.85rem;">
+                <span style="color:var(--text-light);">🟢 Beginner</span>
+                <strong style="color:var(--navy);">18 Challenges</strong>
+              </div>
+              <div style="height:6px; background:var(--gray-light); border-radius:6px;">
+                <div style="height:100%; width:36%; background:linear-gradient(90deg,#4caf50,#81c784); border-radius:6px;"></div>
+              </div>
+              <div style="display:flex; justify-content:space-between; font-size:0.85rem;">
+                <span style="color:var(--text-light);">🟡 Intermediate</span>
+                <strong style="color:var(--navy);">22 Challenges</strong>
+              </div>
+              <div style="height:6px; background:var(--gray-light); border-radius:6px;">
+                <div style="height:100%; width:44%; background:linear-gradient(90deg,#ff9800,#ffb74d); border-radius:6px;"></div>
+              </div>
+              <div style="display:flex; justify-content:space-between; font-size:0.85rem;">
+                <span style="color:var(--text-light);">🔴 Advanced</span>
+                <strong style="color:var(--navy);">10 Challenges</strong>
+              </div>
+              <div style="height:6px; background:var(--gray-light); border-radius:6px;">
+                <div style="height:100%; width:20%; background:linear-gradient(90deg,#f44336,#e57373); border-radius:6px;"></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="sidebar-card">
+            <div class="sidebar-title">🏷️ Popular Topics</div>
+            <div class="sidebar-list">
+              <a href="#">Flow Builder</a>
+              <a href="#">Apex Triggers</a>
+              <a href="#">Lightning Web Components</a>
+              <a href="#">Integration & APIs</a>
+              <a href="#">Security & Sharing</a>
+              <a href="#">Reports & Dashboards</a>
+            </div>
+          </div>
+
+          <div class="newsletter-box">
+            <h3>🔔 New Challenges Alert</h3>
+            <p>Get notified when new Salesforce challenges are posted every week.</p>
+            <div class="newsletter-form">
+              <input type="email" placeholder="Your email address" />
+              <button type="button">Subscribe Free</button>
+            </div>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="SF_Solution_Hub.png" alt="SF Solution Hub" />
+          <p>Connecting Salesforce professionals with the resources, challenges, and community they need to thrive.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-btn">in</a>
+            <a href="#" class="social-btn">𝕏</a>
+            <a href="#" class="social-btn">⌥</a>
+            <a href="#" class="social-btn">☁</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Learn</h4>
+          <ul>
+            <li><a href="learning.html">Learning Paths</a></li>
+            <li><a href="learning.html">Certification Prep</a></li>
+            <li><a href="learning.html">Video Tutorials</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Practice</h4>
+          <ul>
+            <li><a href="challenges.html">SF Challenges</a></li>
+            <li><a href="challenges.html">Flow Builder Labs</a></li>
+            <li><a href="tips.html">Tips & Tricks</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="about.html">Our Team</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 <span>SF Solution Hub</span>. All rights reserved.</span>
+        <span>Made with ☁️ for the Salesforce Community</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('navMenu').classList.toggle('open');
+    }
+    function filterCards(cat, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.challenge-card').forEach(card => {
+        const categories = card.dataset.category || '';
+        card.style.display = (cat === 'all' || categories.includes(cat)) ? 'flex' : 'none';
+      });
+    }
+  </script>
+</body>
+</html>

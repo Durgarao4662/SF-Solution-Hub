@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tips & Tricks — SF Solution Hub</title>
+  <meta name="description" content="Expert Salesforce tips, tricks, and best practices from certified professionals." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="SF_Solution_Hub.png" />
+  <style>
+    .tip-card {
+      background: var(--white);
+      border-radius: var(--radius-lg);
+      border: 1px solid var(--gray-light);
+      padding: 1.75rem;
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+    .tip-card::after {
+      content: attr(data-number);
+      position: absolute;
+      top: 1rem; right: 1.25rem;
+      font-family: var(--font-head);
+      font-size: 3rem;
+      font-weight: 800;
+      color: rgba(21,101,192,0.06);
+      line-height: 1;
+      pointer-events: none;
+    }
+    .tip-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-lg);
+      border-color: rgba(30,144,255,0.2);
+    }
+    .tip-number {
+      width: 32px; height: 32px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--blue), var(--cyan));
+      color: white;
+      font-family: var(--font-head);
+      font-size: 0.8rem;
+      font-weight: 700;
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 1rem;
+      flex-shrink: 0;
+    }
+    .tip-pro-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 0.65rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #b45309;
+      background: #fef3c7;
+      border: 1px solid #fde68a;
+      padding: 2px 8px;
+      border-radius: 100px;
+      margin-left: 0.5rem;
+    }
+    .code-snippet {
+      background: var(--navy);
+      border-radius: 10px;
+      padding: 1rem 1.25rem;
+      font-family: 'Courier New', monospace;
+      font-size: 0.8rem;
+      color: #a5f3fc;
+      margin: 0.75rem 0;
+      overflow-x: auto;
+      border-left: 3px solid var(--cyan);
+    }
+    .code-snippet .comment { color: #6b7280; }
+    .code-snippet .keyword { color: #93c5fd; }
+    .code-snippet .string  { color: #86efac; }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="SF_Solution_Hub.png" alt="SF Solution Hub Logo" />
+        <div class="nav-logo-text">
+          <span class="brand"><span>SF</span> Solution Hub</span>
+          <span class="tagline">Connecting Salesforce. Empowering Business.</span>
+        </div>
+      </a>
+      <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="challenges.html">SF Challenges</a></li>
+        <li><a href="learning.html">SF Learning</a></li>
+        <li><a href="tips.html" class="active">Tips & Tricks</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="challenges.html" class="nav-cta">Get Started →</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <div class="breadcrumb"><a href="index.html">Home</a> › Tips & Tricks</div>
+      <div class="section-label" style="color:var(--cyan);">💡 Expert Insights</div>
+      <h1>Salesforce <span>Tips & Tricks</span></h1>
+      <p>Bite-sized productivity hacks, hidden features, and best practices from certified Salesforce pros to supercharge your workflow.</p>
+    </div>
+  </div>
+
+  <!-- TIPS CONTENT -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="content-layout">
+        <div>
+          <!-- Filter Tabs -->
+          <div class="filter-tabs" id="filterTabs">
+            <button class="filter-btn active" onclick="filterTips('all', this)">All Tips</button>
+            <button class="filter-btn" onclick="filterTips('admin', this)">Admin</button>
+            <button class="filter-btn" onclick="filterTips('developer', this)">Developer</button>
+            <button class="filter-btn" onclick="filterTips('flow', this)">Flow</button>
+            <button class="filter-btn" onclick="filterTips('productivity', this)">Productivity</button>
+            <button class="filter-btn" onclick="filterTips('security', this)">Security</button>
+          </div>
+
+          <div style="display:flex; flex-direction:column; gap:1.5rem;" id="tipsGrid">
+
+            <div class="tip-card" data-category="admin productivity" data-number="01">
+              <div style="display:flex; align-items:flex-start; gap:1rem; margin-bottom:0.75rem;">
+                <div class="tip-number">01</div>
+                <div style="flex:1;">
+                  <div style="display:flex; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.5rem;">
+                    <div class="card-tag">Admin</div>
+                    <span class="tip-pro-badge">⭐ Pro Tip</span>
+                  </div>
+                  <h3 class="card-title">Use Quick Text to Save Hours on Repetitive Responses</h3>
+                </div>
+              </div>
+              <p class="card-text">Quick Text lets users insert pre-defined text snippets into emails, chatter posts, and case comments with a simple shortcut. Set up a library of standard responses to cut response time by 60% for your service team.</p>
+              <p class="card-text" style="color:var(--blue); font-size:0.82rem; font-weight:500;">📍 Setup → Quick Text → New Quick Text → Assign to relevant channels & profiles</p>
+            </div>
+
+            <div class="tip-card" data-category="developer" data-number="02">
+              <div style="display:flex; align-items:flex-start; gap:1rem; margin-bottom:0.75rem;">
+                <div class="tip-number">02</div>
+                <div style="flex:1;">
+                  <div style="display:flex; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.5rem;">
+                    <div class="card-tag">Developer</div>
+                  </div>
+                  <h3 class="card-title">Always Bulkify Your Apex Triggers — Here's a Template</h3>
+                </div>
+              </div>
+              <p class="card-text">A non-bulkified trigger will fail in production when data loaders or integrations process 200+ records at once. Always use collections and process records in bulk.</p>
+              <div class="code-snippet">
+<span class="keyword">trigger</span> OpportunityTrigger <span class="keyword">on</span> Opportunity (after update) {<br/>
+&nbsp;&nbsp;<span class="comment">// ✅ Correct: Collect IDs first, then query once</span><br/>
+&nbsp;&nbsp;List&lt;Id&gt; wonOppIds = <span class="keyword">new</span> List&lt;Id&gt;();<br/>
+&nbsp;&nbsp;<span class="keyword">for</span> (Opportunity opp : Trigger.new) {<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">if</span> (opp.StageName == <span class="string">'Closed Won'</span>) wonOppIds.add(opp.Id);<br/>
+&nbsp;&nbsp;}<br/>
+&nbsp;&nbsp;<span class="comment">// One query for all records — not N queries in a loop!</span><br/>
+}
+              </div>
+            </div>
+
+            <div class="tip-card" data-category="flow admin" data-number="03">
+              <div style="display:flex; align-items:flex-start; gap:1rem; margin-bottom:0.75rem;">
+                <div class="tip-number">03</div>
+                <div style="flex:1;">
+                  <div style="display:flex; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.5rem;">
+                    <div class="card-tag">Flow Builder</div>
+                    <span class="tip-pro-badge">⭐ Pro Tip</span>
+                  </div>
+                  <h3 class="card-title">Use "Get Records" with Limit 1 for Performance Optimization</h3>
+                </div>
+              </div>
+              <p class="card-text">When you only need one record in a Flow, always set the "How Many Records to Store" option to "Only the first record." This significantly reduces memory usage and improves flow performance, especially in high-volume scenarios.</p>
+              <p class="card-text" style="color:var(--blue); font-size:0.82rem; font-weight:500;">⚡ Performance Impact: Up to 40% faster execution on record-triggered flows with large datasets.</p>
+            </div>
+
+            <div class="tip-card" data-category="security admin" data-number="04">
+              <div style="display:flex; align-items:flex-start; gap:1rem; margin-bottom:0.75rem;">
+                <div class="tip-number">04</div>
+                <div style="flex:1;">
+                  <div style="display:flex; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.5rem;">
+                    <div class="card-tag">Security</div>
+                  </div>
+                  <h3 class="card-title">Run the Health Check Tool Regularly — Here's What to Look For</h3>
+                </div>
+              </div>
+              <p class="card-text">Salesforce's Health Check tool gives your org a security score out of 100. A good score is 80+. Run it quarterly and focus on: Password Policies, Session Settings, Login IP Ranges, and Certificate management.</p>
+              <p class="card-text" style="color:var(--blue); font-size:0.82rem; font-weight:500;">📍 Setup → Security → Health Check. Aim for High Risk = 0, Medium Risk &lt; 3.</p>
+            </div>
+
+            <div class="tip-card" data-category="developer productivity" data-number="05">
+              <div style="display:flex; align-items:flex-start; gap:1rem; margin-bottom:0.75rem;">
+                <div class="tip-number">05</div>
+                <div style="flex:1;">
+                  <div style="display:flex; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.5rem;">
+                    <div class="card-tag">Developer</div>
+                    <span class="tip-pro-badge">⭐ Pro Tip</span>
+                  </div>
+                  <h3 class="card-title">Use Custom Metadata Types Over Custom Settings for Config Data</h3>
+                </div>
+              </div>
+              <p class="card-text">Custom Metadata Types (CMTs) are deployable and can be packaged — Custom Settings cannot. Use CMTs for all configuration data like API endpoints, thresholds, and feature flags. They're also accessible in Flows without Apex.</p>
+              <div class="code-snippet">
+<span class="comment">// Access CMT in Apex</span><br/>
+My_Config__mdt config = [<br/>
+&nbsp;&nbsp;<span class="keyword">SELECT</span> API_Endpoint__c, Timeout__c<br/>
+&nbsp;&nbsp;<span class="keyword">FROM</span> My_Config__mdt<br/>
+&nbsp;&nbsp;<span class="keyword">WHERE</span> DeveloperName = <span class="string">'Production'</span><br/>
+&nbsp;&nbsp;<span class="keyword">LIMIT</span> 1<br/>
+];
+              </div>
+            </div>
+
+            <div class="tip-card" data-category="productivity admin" data-number="06">
+              <div style="display:flex; align-items:flex-start; gap:1rem; margin-bottom:0.75rem;">
+                <div class="tip-number">06</div>
+                <div style="flex:1;">
+                  <div style="display:flex; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.5rem;">
+                    <div class="card-tag">Productivity</div>
+                  </div>
+                  <h3 class="card-title">Master Keyboard Shortcuts in Salesforce Lightning</h3>
+                </div>
+              </div>
+              <p class="card-text">Speed up your daily workflow with these Lightning keyboard shortcuts that most users never discover:</p>
+              <div style="display:grid; grid-template-columns:1fr 1fr; gap:0.5rem; margin:0.75rem 0; font-size:0.82rem;">
+                <div style="background:var(--off-white); padding:0.6rem 0.75rem; border-radius:8px;"><strong style="color:var(--navy);">Ctrl+/</strong> <span style="color:var(--text-light);">— Global Search</span></div>
+                <div style="background:var(--off-white); padding:0.6rem 0.75rem; border-radius:8px;"><strong style="color:var(--navy);">Ctrl+Alt+N</strong> <span style="color:var(--text-light);">— New Record</span></div>
+                <div style="background:var(--off-white); padding:0.6rem 0.75rem; border-radius:8px;"><strong style="color:var(--navy);">Alt+S</strong> <span style="color:var(--text-light);">— Save Record</span></div>
+                <div style="background:var(--off-white); padding:0.6rem 0.75rem; border-radius:8px;"><strong style="color:var(--navy);">Ctrl+Alt+E</strong> <span style="color:var(--text-light);">— Edit Mode</span></div>
+              </div>
+            </div>
+
+            <div class="tip-card" data-category="flow developer" data-number="07">
+              <div style="display:flex; align-items:flex-start; gap:1rem; margin-bottom:0.75rem;">
+                <div class="tip-number">07</div>
+                <div style="flex:1;">
+                  <div style="display:flex; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.5rem;">
+                    <div class="card-tag">Flow</div>
+                    <span class="tip-pro-badge">⭐ Pro Tip</span>
+                  </div>
+                  <h3 class="card-title">Fault Paths Are Not Optional — Handle Every Apex Action</h3>
+                </div>
+              </div>
+              <p class="card-text">Every Apex Action and Create/Update/Delete element in your Flow should have a Fault Path connected. Without it, your Flow will silently fail when errors occur — and users won't know why their action didn't work.</p>
+              <p class="card-text" style="color:var(--blue); font-size:0.82rem; font-weight:500;">✅ Best Practice: Connect all Fault Paths to a screen element that shows {!$Flow.FaultMessage} for visibility.</p>
+            </div>
+
+            <div class="tip-card" data-category="security developer" data-number="08">
+              <div style="display:flex; align-items:flex-start; gap:1rem; margin-bottom:0.75rem;">
+                <div class="tip-number">08</div>
+                <div style="flex:1;">
+                  <div style="display:flex; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:0.5rem;">
+                    <div class="card-tag">Security</div>
+                    <div class="card-tag">Developer</div>
+                  </div>
+                  <h3 class="card-title">Understand "with sharing" vs "without sharing" in Apex</h3>
+                </div>
+              </div>
+              <p class="card-text">Failing to declare sharing in your Apex classes is a security risk. By default, Apex runs in system mode. Always explicitly declare your sharing context — especially in service classes called from Lightning components.</p>
+              <div class="code-snippet">
+<span class="keyword">public with sharing class</span> AccountService {<br/>
+&nbsp;&nbsp;<span class="comment">// Respects user's record access — use for most classes</span><br/>
+}<br/><br/>
+<span class="keyword">public without sharing class</span> SystemService {<br/>
+&nbsp;&nbsp;<span class="comment">// Bypasses sharing — use only when explicitly needed</span><br/>
+}
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- SIDEBAR -->
+        <aside>
+          <div class="sidebar-card">
+            <div class="sidebar-title">🗂️ Tip Categories</div>
+            <div style="display:flex; flex-direction:column; gap:0.5rem;">
+              <div style="display:flex; justify-content:space-between; font-size:0.82rem; padding:0.4rem 0; border-bottom:1px solid var(--gray-light);">
+                <span style="color:var(--text-light);">⚙️ Admin Tips</span>
+                <span style="font-weight:600; color:var(--navy);">42</span>
+              </div>
+              <div style="display:flex; justify-content:space-between; font-size:0.82rem; padding:0.4rem 0; border-bottom:1px solid var(--gray-light);">
+                <span style="color:var(--text-light);">💻 Developer Tips</span>
+                <span style="font-weight:600; color:var(--navy);">68</span>
+              </div>
+              <div style="display:flex; justify-content:space-between; font-size:0.82rem; padding:0.4rem 0; border-bottom:1px solid var(--gray-light);">
+                <span style="color:var(--text-light);">⚡ Flow Tips</span>
+                <span style="font-weight:600; color:var(--navy);">35</span>
+              </div>
+              <div style="display:flex; justify-content:space-between; font-size:0.82rem; padding:0.4rem 0; border-bottom:1px solid var(--gray-light);">
+                <span style="color:var(--text-light);">🔐 Security Tips</span>
+                <span style="font-weight:600; color:var(--navy);">28</span>
+              </div>
+              <div style="display:flex; justify-content:space-between; font-size:0.82rem; padding:0.4rem 0;">
+                <span style="color:var(--text-light);">🚀 Productivity</span>
+                <span style="font-weight:600; color:var(--navy);">27</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="sidebar-card">
+            <div class="sidebar-title">🔥 Most Popular</div>
+            <div class="sidebar-list">
+              <a href="#">Bulkify Apex Triggers (Best Template)</a>
+              <a href="#">Flow Fault Paths Guide</a>
+              <a href="#">Security Health Check Setup</a>
+              <a href="#">Custom Metadata vs Settings</a>
+              <a href="#">LWC Performance Tips</a>
+            </div>
+          </div>
+
+          <div class="newsletter-box">
+            <h3>💡 Tip of the Week</h3>
+            <p>Get one expert Salesforce tip delivered to your inbox every Tuesday morning.</p>
+            <div class="newsletter-form">
+              <input type="email" placeholder="Your email address" />
+              <button type="button">Subscribe Free</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="SF_Solution_Hub.png" alt="SF Solution Hub" />
+          <p>Connecting Salesforce professionals with the resources, challenges, and community they need to thrive.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-btn">in</a>
+            <a href="#" class="social-btn">𝕏</a>
+            <a href="#" class="social-btn">⌥</a>
+            <a href="#" class="social-btn">☁</a>
+          </div>
+        </div>
+        <div class="footer-col"><h4>Learn</h4><ul>
+          <li><a href="learning.html">Learning Paths</a></li>
+          <li><a href="learning.html">Certification Prep</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Practice</h4><ul>
+          <li><a href="challenges.html">SF Challenges</a></li>
+          <li><a href="tips.html">Tips & Tricks</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Company</h4><ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul></div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 <span>SF Solution Hub</span>. All rights reserved.</span>
+        <span>Made with ☁️ for the Salesforce Community</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('navMenu').classList.toggle('open');
+    }
+    function filterTips(cat, btn) {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      document.querySelectorAll('.tip-card').forEach(card => {
+        const categories = card.dataset.category || '';
+        card.style.display = (cat === 'all' || categories.includes(cat)) ? 'block' : 'none';
+      });
+    }
+  </script>
+</body>
+</html>

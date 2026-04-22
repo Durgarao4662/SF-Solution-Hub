@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SF Learning — SF Solution Hub</title>
+  <meta name="description" content="Structured Salesforce learning paths for Admins, Developers, Architects, and Consultants." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="SF_Solution_Hub.png" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="SF_Solution_Hub.png" alt="SF Solution Hub Logo" />
+        <div class="nav-logo-text">
+          <span class="brand"><span>SF</span> Solution Hub</span>
+          <span class="tagline">Connecting Salesforce. Empowering Business.</span>
+        </div>
+      </a>
+      <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+        <span></span><span></span><span></span>
+      </div>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="challenges.html">SF Challenges</a></li>
+        <li><a href="learning.html" class="active">SF Learning</a></li>
+        <li><a href="tips.html">Tips & Tricks</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="challenges.html" class="nav-cta">Get Started →</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <div class="page-hero">
+    <div class="page-hero-inner">
+      <div class="breadcrumb"><a href="index.html">Home</a> › SF Learning</div>
+      <div class="section-label" style="color:var(--cyan);">📚 Learning Paths</div>
+      <h1>Salesforce <span>Learning Hub</span></h1>
+      <p>Structured paths, certification guides, and curated resources to take you from beginner to Salesforce expert — at your own pace.</p>
+    </div>
+  </div>
+
+  <!-- LEARNING PATHS -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-label">Role-Based Paths</div>
+      <h2 class="section-title">Choose Your Learning Path</h2>
+      <p class="section-desc">Curated roadmaps tailored to your Salesforce role and experience level.</p>
+
+      <div class="cards-grid">
+
+        <div class="learn-card">
+          <div class="learn-card-top">
+            <div class="learn-icon" style="background:linear-gradient(135deg,#e3f2fd,#bbdefb);">🛡️</div>
+            <div>
+              <div class="card-tag">Admin</div>
+              <h3 class="card-title" style="margin:0;">Salesforce Admin Path</h3>
+            </div>
+          </div>
+          <div class="learn-card-body">
+            <p class="card-text">Master the Admin certification: user management, data security, automation, reports, and more. Perfect for beginners entering the ecosystem.</p>
+            <div style="display:flex; gap:1rem; font-size:0.78rem; color:var(--gray); margin-bottom:0.75rem;">
+              <span>📖 24 Modules</span>
+              <span>⏱ ~40 Hours</span>
+              <span>🎯 ADM-201 Cert</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" style="width:65%"></div></div>
+            <div class="progress-label"><span>Course Progress</span><span>65% Complete</span></div>
+            <a href="#" class="card-link" style="margin-top:1rem;">
+              Continue Path →
+            </a>
+          </div>
+        </div>
+
+        <div class="learn-card">
+          <div class="learn-card-top">
+            <div class="learn-icon" style="background:linear-gradient(135deg,#e8f5e9,#c8e6c9);">💻</div>
+            <div>
+              <div class="card-tag">Developer</div>
+              <h3 class="card-title" style="margin:0;">Platform Developer Path</h3>
+            </div>
+          </div>
+          <div class="learn-card-body">
+            <p class="card-text">Dive into Apex programming, SOQL, LWC, triggers, and integration patterns. Designed for developers transitioning to or growing within Salesforce.</p>
+            <div style="display:flex; gap:1rem; font-size:0.78rem; color:var(--gray); margin-bottom:0.75rem;">
+              <span>📖 32 Modules</span>
+              <span>⏱ ~60 Hours</span>
+              <span>🎯 PD1 Cert</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" style="width:30%"></div></div>
+            <div class="progress-label"><span>Course Progress</span><span>30% Complete</span></div>
+            <a href="#" class="card-link" style="margin-top:1rem;">
+              Start Path →
+            </a>
+          </div>
+        </div>
+
+        <div class="learn-card">
+          <div class="learn-card-top">
+            <div class="learn-icon" style="background:linear-gradient(135deg,#fff3e0,#ffe0b2);">🏗️</div>
+            <div>
+              <div class="card-tag">Architect</div>
+              <h3 class="card-title" style="margin:0;">Solution Architect Path</h3>
+            </div>
+          </div>
+          <div class="learn-card-body">
+            <p class="card-text">Learn enterprise architecture patterns, data modelling, integration strategies, and multi-cloud implementations for complex Salesforce solutions.</p>
+            <div style="display:flex; gap:1rem; font-size:0.78rem; color:var(--gray); margin-bottom:0.75rem;">
+              <span>📖 40 Modules</span>
+              <span>⏱ ~80 Hours</span>
+              <span>🎯 App Architect</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" style="width:10%"></div></div>
+            <div class="progress-label"><span>Course Progress</span><span>10% Complete</span></div>
+            <a href="#" class="card-link" style="margin-top:1rem;">
+              Start Path →
+            </a>
+          </div>
+        </div>
+
+        <div class="learn-card">
+          <div class="learn-card-top">
+            <div class="learn-icon" style="background:linear-gradient(135deg,#f3e5f5,#e1bee7);">🤝</div>
+            <div>
+              <div class="card-tag">Consultant</div>
+              <h3 class="card-title" style="margin:0;">Sales Cloud Consultant</h3>
+            </div>
+          </div>
+          <div class="learn-card-body">
+            <p class="card-text">Understand Sales Cloud features, implementation methodology, data migration, and stakeholder management for successful Salesforce deployments.</p>
+            <div style="display:flex; gap:1rem; font-size:0.78rem; color:var(--gray); margin-bottom:0.75rem;">
+              <span>📖 28 Modules</span>
+              <span>⏱ ~50 Hours</span>
+              <span>🎯 SCC Cert</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" style="width:0%"></div></div>
+            <div class="progress-label"><span>Course Progress</span><span>Not Started</span></div>
+            <a href="#" class="card-link" style="margin-top:1rem;">
+              Start Path →
+            </a>
+          </div>
+        </div>
+
+        <div class="learn-card">
+          <div class="learn-card-top">
+            <div class="learn-icon" style="background:linear-gradient(135deg,#e0f7fa,#b2ebf2);">⚡</div>
+            <div>
+              <div class="card-tag">Automation</div>
+              <h3 class="card-title" style="margin:0;">Flow Builder Mastery</h3>
+            </div>
+          </div>
+          <div class="learn-card-body">
+            <p class="card-text">From basic record-triggered flows to complex screen flows and subflows — become a Salesforce Flow expert with hands-on labs and real use cases.</p>
+            <div style="display:flex; gap:1rem; font-size:0.78rem; color:var(--gray); margin-bottom:0.75rem;">
+              <span>📖 18 Modules</span>
+              <span>⏱ ~30 Hours</span>
+              <span>🎯 Flow Specialist</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" style="width:50%"></div></div>
+            <div class="progress-label"><span>Course Progress</span><span>50% Complete</span></div>
+            <a href="#" class="card-link" style="margin-top:1rem;">
+              Continue Path →
+            </a>
+          </div>
+        </div>
+
+        <div class="learn-card">
+          <div class="learn-card-top">
+            <div class="learn-icon" style="background:linear-gradient(135deg,#fce4ec,#f8bbd9);">🎯</div>
+            <div>
+              <div class="card-tag">Marketing</div>
+              <h3 class="card-title" style="margin:0;">Marketing Cloud Path</h3>
+            </div>
+          </div>
+          <div class="learn-card-body">
+            <p class="card-text">Explore Marketing Cloud Email Studio, Journey Builder, Automation Studio, and Analytics to run data-driven marketing campaigns at scale.</p>
+            <div style="display:flex; gap:1rem; font-size:0.78rem; color:var(--gray); margin-bottom:0.75rem;">
+              <span>📖 22 Modules</span>
+              <span>⏱ ~45 Hours</span>
+              <span>🎯 MC Email Spec</span>
+            </div>
+            <div class="progress-bar"><div class="progress-fill" style="width:0%"></div></div>
+            <div class="progress-label"><span>Course Progress</span><span>Not Started</span></div>
+            <a href="#" class="card-link" style="margin-top:1rem;">
+              Start Path →
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CERTIFICATION GUIDE -->
+  <section class="section">
+    <div class="container">
+      <div class="content-layout">
+        <div>
+          <div class="section-label">Certification Prep</div>
+          <h2 class="section-title">Ace Your Salesforce Certifications</h2>
+          <p class="section-desc">Structured study plans, practice exams, and tips to help you pass on your first attempt.</p>
+
+          <div style="display:flex; flex-direction:column; gap:1rem;">
+
+            <div class="card" style="flex-direction:row; align-items:center; gap:1.5rem; padding:1.25rem 1.5rem;">
+              <div style="font-size:2rem; flex-shrink:0;">🛡️</div>
+              <div style="flex:1;">
+                <div style="display:flex; align-items:center; gap:0.75rem; margin-bottom:0.3rem;">
+                  <h3 class="card-title" style="margin:0; font-size:0.95rem;">Salesforce Administrator (ADM-201)</h3>
+                  <span class="difficulty diff-beginner">Beginner</span>
+                </div>
+                <p style="font-size:0.82rem; color:var(--text-light); margin:0;">60 questions · 105 minutes · 65% pass score</p>
+              </div>
+              <a href="#" class="btn btn-primary" style="padding:0.5rem 1.1rem; font-size:0.78rem; white-space:nowrap;">Study Guide</a>
+            </div>
+
+            <div class="card" style="flex-direction:row; align-items:center; gap:1.5rem; padding:1.25rem 1.5rem;">
+              <div style="font-size:2rem; flex-shrink:0;">💻</div>
+              <div style="flex:1;">
+                <div style="display:flex; align-items:center; gap:0.75rem; margin-bottom:0.3rem;">
+                  <h3 class="card-title" style="margin:0; font-size:0.95rem;">Platform Developer I (PD1)</h3>
+                  <span class="difficulty diff-intermediate">Intermediate</span>
+                </div>
+                <p style="font-size:0.82rem; color:var(--text-light); margin:0;">65 questions · 110 minutes · 68% pass score</p>
+              </div>
+              <a href="#" class="btn btn-primary" style="padding:0.5rem 1.1rem; font-size:0.78rem; white-space:nowrap;">Study Guide</a>
+            </div>
+
+            <div class="card" style="flex-direction:row; align-items:center; gap:1.5rem; padding:1.25rem 1.5rem;">
+              <div style="font-size:2rem; flex-shrink:0;">⚡</div>
+              <div style="flex:1;">
+                <div style="display:flex; align-items:center; gap:0.75rem; margin-bottom:0.3rem;">
+                  <h3 class="card-title" style="margin:0; font-size:0.95rem;">Advanced Administrator (ADV-ADM)</h3>
+                  <span class="difficulty diff-intermediate">Intermediate</span>
+                </div>
+                <p style="font-size:0.82rem; color:var(--text-light); margin:0;">60 questions · 105 minutes · 65% pass score</p>
+              </div>
+              <a href="#" class="btn btn-primary" style="padding:0.5rem 1.1rem; font-size:0.78rem; white-space:nowrap;">Study Guide</a>
+            </div>
+
+            <div class="card" style="flex-direction:row; align-items:center; gap:1.5rem; padding:1.25rem 1.5rem;">
+              <div style="font-size:2rem; flex-shrink:0;">🏗️</div>
+              <div style="flex:1;">
+                <div style="display:flex; align-items:center; gap:0.75rem; margin-bottom:0.3rem;">
+                  <h3 class="card-title" style="margin:0; font-size:0.95rem;">Platform App Builder</h3>
+                  <span class="difficulty diff-beginner">Beginner</span>
+                </div>
+                <p style="font-size:0.82rem; color:var(--text-light); margin:0;">60 questions · 105 minutes · 63% pass score</p>
+              </div>
+              <a href="#" class="btn btn-primary" style="padding:0.5rem 1.1rem; font-size:0.78rem; white-space:nowrap;">Study Guide</a>
+            </div>
+
+            <div class="card" style="flex-direction:row; align-items:center; gap:1.5rem; padding:1.25rem 1.5rem;">
+              <div style="font-size:2rem; flex-shrink:0;">🌐</div>
+              <div style="flex:1;">
+                <div style="display:flex; align-items:center; gap:0.75rem; margin-bottom:0.3rem;">
+                  <h3 class="card-title" style="margin:0; font-size:0.95rem;">Integration Architect</h3>
+                  <span class="difficulty diff-advanced">Advanced</span>
+                </div>
+                <p style="font-size:0.82rem; color:var(--text-light); margin:0;">60 questions · 120 minutes · 63% pass score</p>
+              </div>
+              <a href="#" class="btn btn-primary" style="padding:0.5rem 1.1rem; font-size:0.78rem; white-space:nowrap;">Study Guide</a>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- SIDEBAR -->
+        <aside>
+          <div class="sidebar-card">
+            <div class="sidebar-title">🔗 Useful Resources</div>
+            <div class="sidebar-list">
+              <a href="https://trailhead.salesforce.com" target="_blank">Salesforce Trailhead</a>
+              <a href="https://developer.salesforce.com/docs" target="_blank">Salesforce Developer Docs</a>
+              <a href="https://help.salesforce.com" target="_blank">Salesforce Help Portal</a>
+              <a href="https://trailblazer.salesforce.com" target="_blank">Trailblazer Community</a>
+              <a href="https://certification.salesforce.com" target="_blank">Certification Portal</a>
+            </div>
+          </div>
+
+          <div class="sidebar-card">
+            <div class="sidebar-title">📈 Learning Stats</div>
+            <div style="display:flex; flex-direction:column; gap:1rem; font-size:0.85rem;">
+              <div style="display:flex; justify-content:space-between;">
+                <span style="color:var(--text-light);">Paths Available</span>
+                <strong style="color:var(--navy);">12 Paths</strong>
+              </div>
+              <div style="display:flex; justify-content:space-between;">
+                <span style="color:var(--text-light);">Total Modules</span>
+                <strong style="color:var(--navy);">186 Modules</strong>
+              </div>
+              <div style="display:flex; justify-content:space-between;">
+                <span style="color:var(--text-light);">Certs Covered</span>
+                <strong style="color:var(--navy);">15+ Certs</strong>
+              </div>
+              <div style="display:flex; justify-content:space-between;">
+                <span style="color:var(--text-light);">Learners Enrolled</span>
+                <strong style="color:var(--navy);">3,200+</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="newsletter-box">
+            <h3>📚 Weekly Digest</h3>
+            <p>Get weekly Salesforce learning tips, new modules, and certification updates.</p>
+            <div class="newsletter-form">
+              <input type="email" placeholder="Your email address" />
+              <button type="button">Subscribe Free</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="SF_Solution_Hub.png" alt="SF Solution Hub" />
+          <p>Connecting Salesforce professionals with the resources, challenges, and community they need to thrive.</p>
+          <div class="footer-socials">
+            <a href="#" class="social-btn">in</a>
+            <a href="#" class="social-btn">𝕏</a>
+            <a href="#" class="social-btn">⌥</a>
+            <a href="#" class="social-btn">☁</a>
+          </div>
+        </div>
+        <div class="footer-col"><h4>Learn</h4><ul>
+          <li><a href="learning.html">Learning Paths</a></li>
+          <li><a href="learning.html">Certification Prep</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Practice</h4><ul>
+          <li><a href="challenges.html">SF Challenges</a></li>
+          <li><a href="tips.html">Tips & Tricks</a></li>
+        </ul></div>
+        <div class="footer-col"><h4>Company</h4><ul>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul></div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 <span>SF Solution Hub</span>. All rights reserved.</span>
+        <span>Made with ☁️ for the Salesforce Community</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('navMenu').classList.toggle('open');
+    }
+  </script>
+</body>
+</html>
